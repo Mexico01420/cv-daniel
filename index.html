@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <!-- Configura los caracteres del documento -->
+    <title>CV - Daniel Gallegos</title>
+
+    <style>
+        /* Estilos generales de la página */
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: #eaeef3;
+        }
+
+        /* Contenedor principal del CV */
+        .curriculum {
+            width: 950px;
+            margin: 40px auto;
+            background: #ffffff;
+            display: grid;
+            grid-template-columns: 35% 65%;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        /* COLUMNA IZQUIERDA */
+        .columna-izquierda {
+            background: #f6f8fb;
+            padding: 35px;
+            text-align: center;
+        }
+
+        /* Contenedor de foto */
+        .foto {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #2563eb;
+        }
+
+        /*  foto */
+        .foto img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Nombre  */
+        .nombre {
+            font-size: 26px;
+            font-weight: 700;
+            color: #1f2937;
+        }
+
+        /* Profesión */
+        .titulo {
+            font-size: 14px;
+            color: #2563eb;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        /* Secciones generales */
+        .seccion {
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        /* Títulos */
+        .seccion h3 {
+            font-size: 14px;
+            color: #2563eb;
+            border-left: 4px solid #2563eb;
+            padding-left: 10px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        /* Texto normal */
+        .seccion p {
+            margin: 8px 0;
+            font-size: 14px;
+            color: #374151;
+        }
+
+        /* COLUMNA DERECHA */
+        .columna-derecha {
+            padding: 35px;
+        }
+
+        /* Información de contacto */
+        .contacto {
+            background: #2563eb;
+            color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: right;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .contacto p {
+            margin: 5px 0;
+        }
+
+        /* Secciones del lado derecho */
+        .seccion-derecha {
+            margin-bottom: 30px;
+        }
+
+        .seccion-derecha h3 {
+            font-size: 15px;
+            color: #1f2937;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 6px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .seccion-derecha p {
+            font-size: 14px;
+            margin: 8px 0;
+            color: #374151;
+        }
+
+        /* Año a la derecha */
+        .anio {
+            float: right;
+            color: #2563eb;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<div class="curriculum">
+
+    <!-- COLUMNA IZQUIERDA -->
+    <div class="columna-izquierda">
+
+        <!-- FOTO -->
+        <div class="foto">
+            <img src="Daniel.jpeg" alt="Foto Daniel Gallegos">
+        </div>
+
+        <div class="nombre">Daniel Gallegos</div>
+        <div class="titulo">Ingeniero Desarrollador de Software</div>
+
+        <!-- Información personal -->
+        <div class="seccion">
+            <h3>Información adicional</h3>
+            <p><strong>Género:</strong> Hombre</p>
+            <p><strong>Fecha de nacimiento:</strong> 19/12/2006</p>
+            <p><strong>Lugar de nacimiento:</strong> Nuevo León</p>
+            <p><strong>Nacionalidad:</strong> Mexicano</p>
+            <p><strong>Estado civil:</strong> Soltero</p>
+        </div>
+
+        <!-- Descripción personal -->
+        <div class="seccion">
+            <h3>Acerca de</h3>
+            <p>
+                Estudiante de Ingeniería en Desarrollo de Software con conocimientos en programación.
+                He participado en proyectos académicos aplicando análisis de datos y desarrollo de software.
+                Me destaco por ser responsable, organizado y con disposición para aprender.
+                Busco fortalecer mis habilidades técnicas durante mi formación universitaria.
+            </p>
+        </div>
+
+        <!-- Habilidades -->
+        <div class="seccion">
+            <h3>Habilidades</h3>
+            <p>Programación básica (POO)</p>
+            <p>Fundamentos de ciencia de datos</p>
+            <p>Computación en la nube (básico)</p>
+        </div>
+
+        <!-- Idiomas -->
+        <div class="seccion">
+            <h3>Idiomas</h3>
+            <p>Inglés — C1</p>
+        </div>
+
+    </div>
+
+    <!-- COLUMNA DERECHA -->
+    <div class="columna-derecha">
+
+        <!-- Contacto -->
+        <div class="contacto">
+            <p>Forsitia #208, Rincón de la Moraleja</p>
+            <p>Apodaca, 66632</p>
+            <p><strong>8181780002</strong></p>
+            <p><strong>al0715181@tecmilenio.mx</strong></p>
+        </div>
+
+        <!-- Educación -->
+        <div class="seccion-derecha">
+            <h3>Educación</h3>
+            <p><strong>Universidad:</strong> Tecmilenio</p>
+            <p>Presente</p>
+            <p>San Nicolás de los Garza, NL</p>
+        </div>
+
+        <!-- Certificados -->
+        <div class="seccion-derecha">
+            <h3>Certificados</h3>
+            <p>Probabilidad y estadística para ciencia de datos <span class="anio">2025</span></p>
+            <p>Fundamentos de Programación <span class="anio">2025</span></p>
+            <p>Computación en la nube <span class="anio">2025</span></p>
+            <p>Programación Orientada a Objetos <span class="anio">2025</span></p>
+            <p>Sistemas Operativos <span class="anio">2025</span></p>
+            <p>Ciencia de Datos <span class="anio">2025</span></p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
